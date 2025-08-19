@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics of Quantum Computing</title>
+</head>
+<body>
+   <div>
+     <h1 style="text-align: center; color:rgb(11, 12, 12)">Basics of Quantum Computing</h1>
+     <h3>Quantum computing? What is quantum computing? It’s a way of understanding the universe at its most basic level, at the most fundamental level, it's all about studying the universe at its smallest level like atomic level</h3>
+    </div>
+    </br><hr></br>
+    <div> &nbsp;&nbsp;&nbsp;
+        <h2>Contents</h2>
+        <ul>
+            <li>Introduction</li>
+            <li>Bits to Qubits</li>
+            <li>Quantum Gates</li>
+            <li>Measurment & Quantum Entanglment</li>
+            <li>Quantum Circuits</li>
+            <li>Conclusion</li>
+        </ul>
+        <br>
+        <hr>
+        <h2>Introduction</h2>
+        <p><strong>Quantum computing</strong> is a fascinating field that helps us understand the world at the tiniest level - much smaller than what we can see with our eyes, like atoms and tiny particles. Unlike <strong> regular/classical computers </strong> that work with bits (which are either 0 or 1), quantum computers use qubits that can be both 0 and 1 at the same time</p>
+        <br>
+        <p><strong> What is classic computer?</strong> A classical computer is the kind of computer we use daily for example our laptops or smartphone is a called claasical computer</p>
+        <br>
+        <p><strong> What is Quantum computer?</strong> Quantum computers are very different. They use quantum bits, called qubits, qubits is noting but term use for bit to reprent quantum bits, which can be both 0 and 1 at the same time also can be in superposition ( can be in any position bitween 0 and 1, to represent Qubit we use sphere <strong> a </strong></p>
+        <img src="https://devopedia.org/images/article/376/3669.1640606814.svg" alt="qubit picture" style="height: 350px; width: 450px;">
+
+        <p><strong>Now before moving lets understand the some concepts</strong></p>
+        <p>A qubit, short for quantum bit, is the fundamental unit of information in quantum computing</p>
+        <br>
+        <p><strong>Quantum Mechanics</strong> Quantum mechanics is a fundamental branch of physics that describes the behavior of matter and energy at atomic and subatomic scales. </p>
+        <p><strong>Classical world (world of fact)</strong>The classical world is the normal world we see and live in every day. In this world, things have a clear position and move in ways we understand. Imagine throwing a ball - it travels through the air in a smooth path, and you can easily tell where it is and where it will land, all of these is called <strong> Classical world.</strong> </p>
+        <p>In this classical world, all the things such as a school a bus a human or a emotions such as happiness or sadness can be convert into equation right? ofcourse i can assume and then i can convert it into a equation...  
+            <br>
+            For example.  there is guy and and he is smiling at this moment , i can write it as
+            Let
+            G=1 if the guy is present, otherwise 0
+            S=1 if the guy is smiling, otherwise 0
+            H=G×S represents happiness (1 means happy, 0 means not happy),
+            H=G×S
+            where as 0 and 1 represnt the state of happiness (H), this could be either 0 or 1, H cant be in two state at the same time, it is a example of classical computing.
+        </p>
+        <br>
+       
+    <h3>Quantum World</h3>
+    <p>The quantum world is a world of possibilities and potential,in the quantum world, tiny particles like electrons can be in many states at once. Imagine a coin spinning in the air - it’s not just heads or tails but a mix of both until it lands, it is world of potential</p>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW4xhqpxg_kHfPc666h1J22tK5E_TanZ81Mxgd2Vy1qaaP_MvR-YJAySmMmg5-C5LK3u-woNuzd3Olc7WhtGO_wHwz5sKn-YJRoqgtOHsth-egssA4uqt9T8LtjkWjtwnmxR9gtl3nnOY/s400/quantumCoinFlipping.jpg" style="height: 350px; width: 450px;"alt="image of coins tossing/quantum example">
+     <h3>Representation of 0 state and 1 state in Quantum Computing</h3>
+        <p>In classical computing, the 0 state and 1 state are simply represented as binary digits 0 and 1. Each bit is either off (0) or on (1), and these two states form the basis for all classical information processing.<br>
+        In quantum computing, the equivalent of a bit is called a qubit. Like classical bits, qubits also have 0 and 1 states, but you can not simply denoted it as simple 0 and 1, rather we use a noation called <a href="https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation">Derac noation</a><br>
+    In Dirac notation, the classical 0 and 1 states of a qubit are written as: <br>
+    |0⟩ it is representation of 0 state, where |0⟩ = [1 0] <br>
+    |1⟩ it is representation of 1 state, where |1⟩ = [0 1] <br></p>
+    <h3>Way to write a quantum state is using Dirac notation (also called bra-ket notation):</h3>
+    <p>∣ψ⟩=α∣0⟩+β∣1⟩ <br>here |0⟩ and |1⟩, are the basic "basis states" (like the classical states 0 and 1, and alpha and beta is complex numbers called amplitudes. The values of alpha and beta determine the probability of the quantum system being found in each state if measured. and These probabilities add up to 1, meaning<br>
+    ∣α∣ 
+2
+ +∣β∣ 
+2
+ =1
+
+<br>
+∣α∣ 
+2
+ +∣β∣ 
+2
+ =1, this equation is also called normality or normalization condition in quantum mechanics and <strong> This condition must always be followed to ensure the quantum state is valid</strong> here module of alpha is the probability of the system being in state in |0⟩ or 0 state and module of beta is the probability of being in state  |1⟩ or 1 state </p>
+    </div>
+    <hr>
+    <div>
+        <h2>Bits to Qubits</h2>
+        <strong> Bits vs Qubits</strong>
+        <p>Bits are the basic units of information in classical computers.
+            <ul>
+                <li>A bit can only be one of two states: 0 or 1.</li>
+                <li>Everything your computer does is built on these 0s and 1s.</li>
+                <li>Like a light switch, a bit is either OFF (0) or ON (1).</li>
+            </ul>
+        </p>
+        <p>Qubits are the basic units of information in quantum computers.
+            <ul>
+                <li>Qubit can be 0, 1, or both at the same time! This is called superposition</li>
+                <li>Imagine a spinning coin — while spinning, it isn’t just heads or tails, it’s kind of both until it lands.</li>
+                <li>Qubits also have a special connection called entanglement that lets them work together in powerful ways.</li>
+                <li>Because of superposition and entanglement, quantum computers can handle many possibilities at once, making them much more powerful for some tasks.</li>
+            </ul>
+            <img src="https://cdn.prod.website-files.com/6698b1473a89b1bf10e263f0/66fa48f028adcd4b22d80553_qubit-01.png" alt="image of qubits" style="height: 200px; width:500px;">
+        </p>
+    </div>
+    <hr>
+    <div>
+        <h2>Quantum Gates</h2>
+        <strong>Quantum Gates</strong>
+        <p>Quantum gates are like the “instructions” or “switches” that change and control qubits, the building blocks of quantum computers</p>
+        <ul>
+            <li>In classical computers, logic gates (like AND, OR, NOT) work on bits (0 or 1) to perform tasks.</li>
+            <li>In quantum computers, quantum gates work on qubits, which can be 0, 1, or both at the same time (superposition).</li>
+        </ul>
+        <p> Quantum gates perform special operations that take advantage of quantum features like superposition and entanglement. They are reversible and represented by mathematical objects called unitary matrices. Using these gates, quantum computers can perform many calculations simultaneously.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Quantum_Logic_Gates.png" alt=" quantum gates photo" style="height: 600px ; width: 400px;">
+        <ol>
+            <li>X Gate (Pauli-X Gate)
+                <ul>
+                    <li>Acts like a classical NOT gate.</li>
+                    <li>Flip|0⟩ to |1⟩ and |1⟩ to |0⟩</li>
+                </ul>
+            </li>
+            <li>Y Gate (Pauli-Y Gate)
+                <ul>
+                    <li>Combines bit-flip and phase-flip operation.</li>
+                    <li>Changes both the state and the phase of the qubit.</li>
+                </ul>
+            </li>
+            <li>Z Gate (Pauli-Z Gate)
+                <ul>
+                    <li>Phase-flip gate.</li>
+                    <li>leaves |0⟩, unchanged but changes the phase of |1⟩</li>
+                </ul>
+            </li>
+            <li>Hadamard Gate (H Gate)
+                <ul>
+                    <li>Creates a superposition state |0⟩ from and |1⟩</li>
+                    <li> Turns a definite state into an equal probability mixture of |0⟩ and |1⟩</li>
+                </ul>
+            </li>
+        </ol>
+        <p> Tap here to know details of rest details <a href="https://en.wikipedia.org/wiki/Quantum_logic_gate">here</a></p>
+    </div>
+    <hr>
+    <div>
+        <h2>Measurment & Quantum Entanglment</h2>
+        <strong>Measurement:</strong>
+        <p>In quantum mechanics, measurement is the act of observing a quantum system, which forces the system to choose a definite state from multiple possibilities. Before measurement, a qubit can be in a superposition, but measuring it "collapses" this superposition to either 0 or 1, with probabilities determined by the quantum state. This process is fundamental because it connects the quantum world with the classical world we experience.</p>
+        <ul>Measurement in Quantum Mechanics
+            <li>Measurement is the process of observing a quantum system.</li>
+            <li>Before measurement, a qubit can be in a superposition, meaning it holds many possible states at once.</li>
+            <li>When we measure, the superposition collapses to one definite state, either |0⟩ or |1⟩ with certain probabilities.</li>
+            <li>This collapse is random but follows probabilities set by the quantum state’s amplitudes</li>
+            <li>Measurement changes the state of the quantum system and gives us classical information.</li>
+        </ul>
+        <strong>Quantum Entanglement </strong>
+        <p>Quantum entanglement is a special link between two or more qubits where the state of one instantly affects the state of the other, regardless of distance. Entangled qubits cannot be described independently, making entanglement a powerful resource for quantum computing, communication, and cryptography. It reveals how quantum physics differs from classical ideas about how things are connected.</p>
+        <ul>Quantum Entanglement
+            <li>Entanglement is a unique quantum connection between two or more qubits.</li>
+            <li>When qubits are entangled, the state of one instantly influences the state of the other, no matter how far apart they are.</li>
+            <li>Entanglement links qubits so strongly that their states cannot be described independently.</li>
+            <li>This effect is the basis for powerful quantum technologies like quantum teleportation and quantum cryptography.</li>
+            <li>It shows that quantum mechanics is very different from classical ideas of locality and independence.</li>
+        </ul>
+    </div>
+    <hr>
+    <div>
+        <h2>Quantum Circuits</h2>
+        <p>A quantum circuit is like a roadmap for quantum computation. It is a sequence of quantum gates arranged to process and manipulate qubits, which are the quantum version of classical bits. Think of it as a set of instructions telling the quantum computer how to change the states of qubits step-by-step.</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjskmZYd_HpFG2KlycM45xQADN_vl4NejnDw&s" alt="quantum circuit image" style="height: 350px; width: 500px;">
+        <p>Quantum circuits are drawn with horizontal lines representing qubits and symbols along these lines representing gates. By combining different gates and qubits in a circuit, complex quantum algorithms can be built to solve problems much faster than classical algorithms on certain tasks</p>
+    </div>
+    <hr>
+    <div>
+        <h2>Conclusion</h2>
+        <p><strong>The heart of Quantum<br> 
+        Whart we just did?? We turn simple fact ( classic world ) into oceane of possibilities, we have seen the  Universe's Grammer ( superposition, entanglement and measurement) <br>
+        Big picture Universe does not contain Quantam information rather universe itself is a Quantam information and itself compute itself , continuesly and all the time it evolve it's state ( from big ban to conscious), every partical inraction is a gate ( Quantam Gate) every wave function (state vector), and in Quantum Computing,  we are not just solving machine problems rather we actully understanding fundamental reality. </strong></p>
+        <br>
+        <h2>Thank you for visting this page...</h2>
+    </div>
+</body>
+</html>
